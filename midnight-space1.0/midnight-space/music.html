@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mood Music · Midnight Space</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav><a href="index.html">Home</a><a href="music.html" aria-current="page">Music</a><a href="watchlist.html">Watchlist</a><a href="journal.html">Journal</a><a href="story.html">Love Game</a><a href="journey.html">Coding</a></nav>
+<main class="wrap">
+<h1>Mood Music</h1>
+<p class="lead">Pick a mood. Songs open a search on YouTube. Add your own below.</p>
+<div class="chips" id="moods" role="group" aria-label="Filter by mood"></div>
+<ul class="list" id="tracks"></ul>
+<form class="panel" id="add">
+<input type="text" id="title" placeholder="Song title" required>
+<input type="text" id="artist" placeholder="Artist" required>
+<select id="mood" aria-label="Mood"></select>
+<button class="primary">Add song</button>
+</form>
+</main>
+<script src=js/music.js></script>
+</body>
+</html>

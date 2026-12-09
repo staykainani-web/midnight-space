@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journal · Midnight Space</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav><a href="index.html">Home</a><a href="music.html">Music</a><a href="watchlist.html">Watchlist</a><a href="journal.html" aria-current="page">Journal</a><a href="story.html">Love Game</a><a href="journey.html">Coding</a></nav>
+<main class="wrap">
+<h1>Journal</h1>
+<p class="lead">Entries stay in this browser. Nobody else sees them.</p>
+<form class="panel" id="add">
+<select id="mood" aria-label="Mood"><option>calm</option><option>happy</option><option>tired</option><option>sad</option><option>excited</option></select>
+<textarea id="text" placeholder="What happened today?" required></textarea>
+<button class="primary">Save entry</button>
+</form>
+<div id="entries"></div>
+</main>
+<script src=js/journal.js></script>
+</body>
+</html>
